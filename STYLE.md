@@ -48,10 +48,33 @@ Calm, patient, honest. Investing that feels like gardening, not gambling. No hyp
 
 ## Sound
 
-- The ElevenLabs voice comes first and stays clear.
-- Soft background music sits underneath and dips when the voice speaks.
-- The same short sound on the end screen every time.
-- Loudness around -14 LUFS, so it's never quieter than the next video in the feed.
+**Voice**
+- The ElevenLabs voice comes first and stays clear. Nothing plays over a key word or number.
+
+**Music**
+- Soft background music underneath, dipping whenever the voice speaks.
+
+**Sound effects**
+Made in code with Lemo-Opuscar's sound-effects tool, so they're original and safe from copyright claims. The same set in every reel, so they become part of the brand.
+
+| Moment | Sound | Feel |
+|---|---|---|
+| Hook text lands (first frame) | Soft low thump | Felt more than heard |
+| Scene change | Gentle whoosh | Short and quiet |
+| On-screen label appears | Soft click or pop | Light |
+| Chart drawing | Quiet rising whoosh under the draw | Builds a little anticipation |
+| Key number lands in gold | Soft ding | The one "reward" sound |
+| Just before the takeaway | Half a second of near-silence, music dips | Makes the line land |
+| End screen | growquietly signature: soft thump plus a warm ding | Identical every reel |
+
+Rules:
+- Effects sit well below the voice and never land on a key word.
+- At most one effect every 2 to 3 seconds. Fewer is better.
+- No cartoon sounds, cash registers, coin drops, explosions or hype risers.
+- Every effect lines up exactly with the frame it belongs to.
+
+**Loudness**
+- Final mix around -14 LUFS with a true-peak limit (Lemo-Opuscar's final step does this).
 
 ## Structure
 
