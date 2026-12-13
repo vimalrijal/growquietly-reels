@@ -23,13 +23,15 @@ claude plugin marketplace add lemomo-ai/lemo-opuscar
 claude plugin install lemo-opuscar@lemolab
 ```
 
-The first time it's used, it downloads its library into `~/lemo-opuscar`. To install its packages up front:
+Then install its packages, including the `voice` tier (the template uses its
+speech check to time the captions to your ElevenLabs track):
 
 ```
-sh ~/lemo-opuscar/plugin/skills/lemo-opuscar/scripts/setup.sh deps
+sh ~/.claude/plugins/marketplaces/lemolab/plugin/skills/lemo-opuscar/scripts/setup.sh deps voice
 ```
 
-You don't need its voice or music add-ons: your voice comes from ElevenLabs.
+That takes a few minutes the first time. You don't need the `music` add-on: the
+template makes its own bed.
 
 ## 4. Get this repo onto your Mac
 
@@ -59,6 +61,12 @@ Claude Code reads `CLAUDE.md` and the growquietly script skill from this folder 
 In Claude Code, in this folder:
 
 > Build the growquietly reel template from STYLE.md, using the Lemo-Opuscar toolkit. Then render reels/01-buffett-bet as the test reel.
+
+Once it's built, every reel is one command (see `template/README.md`):
+
+```
+sh template/render.sh reels/01-buffett-bet
+```
 
 ## Checklist
 

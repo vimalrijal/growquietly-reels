@@ -1,6 +1,7 @@
-# Scene file for reel 01.
-# Draft format: the template will read this once it's built, and the format may be tuned then.
-# "says" is the line the voice speaks during the scene, used to line the scene up with voice.mp3.
+# Scene file for reel 01, in the template's format (template/README.md).
+# Render it with: sh template/render.sh reels/01-buffett-bet
+# "says" is the line the voice speaks in that scene. The template lines the scenes,
+# the captions and every "cue" up with voice.mp3, so numbers land as they're spoken.
 
 id: 01-buffett-bet
 voice: voice.mp3
@@ -13,24 +14,40 @@ scenes:
     says: "In 2008, Warren Buffett bet a million dollars that Wall Street's best couldn't beat one boring fund."
 
   - type: story
-    text: "200+ hedge funds vs 1 index fund"
-    visual: "about 200 small sage dots on the left, one gold dot on the right"
+    visual:
+      kind: dots
+      left:
+        count: 200
+        colour: sage
+        label: "200+ hedge funds"
+      right:
+        count: 1
+        colour: gold
+        label: "1 index fund"
+        cue: "index fund"
     says: "The other side picked hedge funds. Over two hundred of them. Buffett picked a plain index fund. Then left it alone for ten years."
 
   - type: chart
-    text: "126% vs 36%"
     chart:
-      kind: bars_over_time
-      years: [2008, 2017]
-      unit: "%"
+      kind: bars
       series:
         - label: "Index fund"
-          final: 125.8
+          value: 125.8
+          display: "126%"
           colour: gold
-        - label: "Hedge fund picks (average)"
-          final: 36
+          cue: "twenty-six percent"
+        - label: "Hedge fund picks"
+          value: 36
+          display: "36%"
           colour: sage
-      note: "The hedge fund picks lead in 2008, then fall behind from 2009 on."
+          cue: "thirty-six"
+      annotations:
+        - text: "Year one went to the pros"
+          cue: "the pros actually"
+        - text: "Then nine years behind"
+          cue: "nine in a row"
+        - text: "Fees: about 2.5% a year"
+          cue: "fees"
     says: "And the pros actually won year one. Then they lost the next nine in a row. Final score? Buffett's fund was up about a hundred and twenty-six percent. The pros averaged about thirty-six. Buffett's reason? Fees. Around two and a half percent a year, win or lose."
 
   - type: quote
