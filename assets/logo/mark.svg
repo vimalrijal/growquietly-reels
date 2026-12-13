@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="growquietly logo mark">
+<g transform="translate(-7 2)">
+<rect x="44" y="128" width="26" height="32" rx="6" fill="#1F3A2E"/>
+<rect x="80" y="108" width="26" height="52" rx="6" fill="#1F3A2E"/>
+<rect x="116" y="84" width="26" height="76" rx="6" fill="#1F3A2E"/>
+<path d="M129 86 C129 72 128 62 129 50" fill="none" stroke="#1F3A2E" stroke-width="7" stroke-linecap="round"/>
+<path d="M129 64 C134 46 150 36 170 36 C168 56 152 66 129 64 Z" fill="#C9A043"/>
+<path d="M129 76 C122 62 108 56 92 58 C96 74 110 80 129 76 Z" fill="#8FAF8A"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+# Mac
+.DS_Store
+
+# Rendered videos stay on your Mac, not on GitHub
+finished/*
+!finished/.gitkeep
+
+# Build and package folders
+node_modules/
+.venv/
+__pycache__/
+template/.cache/
+renders/
+*.tmp
+
+# Secrets
+.env

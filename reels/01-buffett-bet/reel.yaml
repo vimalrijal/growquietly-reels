@@ -1,0 +1,42 @@
+# Scene file for reel 01.
+# Draft format: the template will read this once it's built, and the format may be tuned then.
+# "says" is the line the voice speaks during the scene, used to line the scene up with voice.mp3.
+
+id: 01-buffett-bet
+voice: voice.mp3
+length_target_seconds: 48
+
+scenes:
+  - type: hook
+    text: "1 boring fund vs Wall Street"
+    highlight: "1 boring fund"
+    says: "In 2008, Warren Buffett bet a million dollars that Wall Street's best couldn't beat one boring fund."
+
+  - type: story
+    text: "200+ hedge funds vs 1 index fund"
+    visual: "about 200 small sage dots on the left, one gold dot on the right"
+    says: "The other side picked hedge funds. Over two hundred of them. Buffett picked a plain index fund. Then left it alone for ten years."
+
+  - type: chart
+    text: "126% vs 36%"
+    chart:
+      kind: bars_over_time
+      years: [2008, 2017]
+      unit: "%"
+      series:
+        - label: "Index fund"
+          final: 125.8
+          colour: gold
+        - label: "Hedge fund picks (average)"
+          final: 36
+          colour: sage
+      note: "The hedge fund picks lead in 2008, then fall behind from 2009 on."
+    says: "And the pros actually won year one. Then they lost the next nine in a row. Final score? Buffett's fund was up about a hundred and twenty-six percent. The pros averaged about thirty-six. Buffett's reason? Fees. Around two and a half percent a year, win or lose."
+
+  - type: quote
+    text: "Stay in it."
+    says: "You don't need to beat the market. You just need to stay in it."
+
+  - type: end
+    cta: "Send this to the mate who's always chasing the next hot stock."
+    says: "Send this to the mate who's always chasing the next hot stock. Invest slowly. Grow quietly."
